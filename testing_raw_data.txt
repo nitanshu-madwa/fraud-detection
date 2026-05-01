@@ -1,0 +1,215 @@
+RAW DATA FOR FRAUD DETECTION API TEST
+
+
+
+
+LOW 
+{
+  "amount": 26909.828349311872,
+  "hour_of_day": 0,
+  "day_of_week": 6,
+  "payment_method": "card",
+  "auth_method": "pin",
+  "merchant_category": "utilities",
+  "is_new_device": 1,
+  "location_change": 0,
+  "is_international": 1,
+  "ip_risk": 0.3279139911987108,
+  "device_trust": 0.07386353384662647,
+  "otp_success_rate": 0.41364442821355096,
+  "txn_velocity_24h": 20,
+  "avg_amount_24h": 10272.295641410881,
+  "merchant_fraud_rate": 0.022125577087695136,
+  "past_fraud_count": 6,
+  "past_disputes": 0,
+  "merchant_diversity": 11,
+  "rapid_succession": 0,
+  "is_new_merchant": 1
+}
+
+{
+  "amount": 3576.300600147059,
+  "hour_of_day": 6,
+  "day_of_week": 5,
+  "payment_method": "upi",
+  "auth_method": "none",
+  "merchant_category": "utilities",
+  "is_new_device": false,
+  "location_change": "false",
+  "is_international": "false",
+  "ip_risk": 0.6861730976485398,
+  "device_trust": 0.174421185429406,
+  "otp_success_rate": 0.9852343687502163,
+  "txn_velocity_24h": 4,
+  "avg_amount_24h": 7317.652805608869,
+  "merchant_fraud_rate": 0.08959995232733048,
+  "past_fraud_count": 6,
+  "past_disputes": 1,
+  "merchant_diversity": 12,
+  "rapid_succession": true,
+  "is_new_merchant": 0
+}
+
+{
+  "amount": 10125.844119980278,
+  "hour_of_day": 14,
+  "day_of_week": 2,
+  "payment_method": "netbanking",
+  "auth_method": "otp",
+  "merchant_category": "utilities",
+  "is_new_device": "no",
+  "location_change": "true",
+  "is_international": "yes",
+  "ip_risk": 0.9512008829311648,
+  "device_trust": 0.17404654614337312,
+  "otp_success_rate": 0.4020948032024156,
+  "txn_velocity_24h": 16,
+  "avg_amount_24h": 17457.053341925788,
+  "merchant_fraud_rate": 0.0005430098938586925,
+  "past_fraud_count": 2,
+  "past_disputes": 1,
+  "merchant_diversity": 10,
+  "rapid_succession": false,
+  "is_new_merchant": true
+}
+
+
+MEDIUM 
+{
+  "amount": 21819.43505622885,
+  "hour_of_day": 7,
+  "day_of_week": 0,
+  "payment_method": "card",
+  "auth_method": "otp",
+  "merchant_category": "fashion",
+  "is_new_device": false,
+  "location_change": "yes",
+  "is_international": 1,
+  "ip_risk": 0.17722177357396174,
+  "device_trust": 0.4243277088588775,
+  "otp_success_rate": 0.803906761532351,
+  "txn_velocity_24h": 12,
+  "avg_amount_24h": 6556.795404902218,
+  "merchant_fraud_rate": 0.012557942165715374,
+  "past_fraud_count": 0,
+  "past_disputes": 5,
+  "merchant_diversity": 12,
+  "rapid_succession": "yes",
+  "is_new_merchant": "yes"
+}
+
+{
+  "amount": 2696.0469190343774,
+  "hour_of_day": 7,
+  "day_of_week": 6,
+  "payment_method": "wallet",
+  "auth_method": "pin",
+  "merchant_category": "gaming",
+  "is_new_device": "no",
+  "location_change": 1,
+  "is_international": 0,
+  "ip_risk": 0.3465342606978622,
+  "device_trust": 0.1760723959039041,
+  "otp_success_rate": 0.6300870941236012,
+  "txn_velocity_24h": 9,
+  "avg_amount_24h": 15987.048105321146,
+  "merchant_fraud_rate": 0.005787825842405537,
+  "past_fraud_count": 0,
+  "past_disputes": 3,
+  "merchant_diversity": 11,
+  "rapid_succession": false,
+  "is_new_merchant": false
+}
+
+{
+  "amount": 25734.794902526908,
+  "hour_of_day": 18,
+  "day_of_week": 0,
+  "payment_method": "upi",
+  "auth_method": "3ds",
+  "merchant_category": "gaming",
+  "is_new_device": "no",
+  "location_change": 0,
+  "is_international": "false",
+  "ip_risk": 0.9167171245169763,
+  "device_trust": 0.07416801331225742,
+  "otp_success_rate": 0.8941766327782957,
+  "txn_velocity_24h": 5,
+  "avg_amount_24h": 7143.944571607256,
+  "merchant_fraud_rate": 0.18618246500634375,
+  "past_fraud_count": 2,
+  "past_disputes": 3,
+  "merchant_diversity": 13,
+  "rapid_succession": false,
+  "is_new_merchant": true
+}
+
+HIGH 
+{
+  "amount": 22067.270459714062,
+  "hour_of_day": 10,
+  "day_of_week": 0,
+  "payment_method": "wallet",
+  "auth_method": "pin",
+  "merchant_category": "utilities",
+  "is_new_device": 1,
+  "location_change": "no",
+  "is_international": 0,
+  "ip_risk": 0.21425488462893394,
+  "device_trust": 0.5186342934272874,
+  "otp_success_rate": 0.4709814780460945,
+  "txn_velocity_24h": 19,
+  "avg_amount_24h": 4841.4910908472975,
+  "merchant_fraud_rate": 0.15583070116521755,
+  "past_fraud_count": 2,
+  "past_disputes": 6,
+  "merchant_diversity": 4,
+  "rapid_succession": "yes",
+  "is_new_merchant": 0
+}
+
+{
+  "amount": 3628.27008397868,
+  "hour_of_day": 16,
+  "day_of_week": 1,
+  "payment_method": "netbanking",
+  "auth_method": "none",
+  "merchant_category": "utilities",
+  "is_new_device": true,
+  "location_change": "true",
+  "is_international": "false",
+  "ip_risk": 0.9476451929113886,
+  "device_trust": 0.12709385133824336,
+  "otp_success_rate": 0.45751397271200545,
+  "txn_velocity_24h": 6,
+  "avg_amount_24h": 19462.096034054546,
+  "merchant_fraud_rate": 0.1891825189915675,
+  "past_fraud_count": 4,
+  "past_disputes": 2,
+  "merchant_diversity": 13,
+  "rapid_succession": true,
+  "is_new_merchant": "yes"
+}
+
+{
+  "amount": 18947.81256356363,
+  "hour_of_day": 23,
+  "day_of_week": 5,
+  "payment_method": "netbanking",
+  "auth_method": "none",
+  "merchant_category": "travel",
+  "is_new_device": true,
+  "location_change": "false",
+  "is_international": 1,
+  "ip_risk": 0.7664478683817546,
+  "device_trust": 0.30234890229919953,
+  "otp_success_rate": 0.8760526213992119,
+  "txn_velocity_24h": 8,
+  "avg_amount_24h": 1564.5308028046086,
+  "merchant_fraud_rate": 0.012299341933689912,
+  "past_fraud_count": 3,
+  "past_disputes": 1,
+  "merchant_diversity": 16,
+  "rapid_succession": false,
+  "is_new_merchant": "yes"
+}
